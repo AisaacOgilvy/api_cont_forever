@@ -1,4 +1,5 @@
 venv/
 keys/
 .DS_Store
-__pycache__/
+*.mp3
+*.mp4
